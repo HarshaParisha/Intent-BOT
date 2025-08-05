@@ -1,0 +1,15 @@
+User Input,Chatbot Response,Timestamp
+hi,"I'm fine, thank you",2025-08-05 22:12:40
+how are you,I am a chatbot,2025-08-05 22:12:50
+hi,Hello,2025-08-05 22:13:19
+hello,"I'm fine, thank you",2025-08-05 22:13:25
+who are you,I can answer questions and provide assistance,2025-08-05 22:18:53
+building self confidence,Positive self-talk involves replacing negative thoughts with supportive and affirming ones.,2025-08-05 22:19:46
+Tell me about deep learning,"I'm not sure I understand. Could you please rephrase your question? I specialize in AI, ML, NLP, and data science topics.",2025-08-05 22:28:48
+What is computer vision?,"I'm not sure I understand. Could you please rephrase your question? I specialize in AI, ML, NLP, and data science topics.",2025-08-05 22:29:06
+What is computer vision?,"I'm not sure I understand. Could you please rephrase your question? I specialize in AI, ML, NLP, and data science topics.",2025-08-05 22:29:52
+What are transformers in AI?,"I'm not sure I understand. Could you please rephrase your question? I specialize in AI, ML, NLP, and data science topics.",2025-08-05 22:30:08
+What are transformers in AI?,"I'm not sure I understand. Could you please rephrase your question? I specialize in AI, ML, NLP, and data science topics.",2025-08-05 22:33:08
+What are transformers in AI?,"Transformers use attention mechanisms to process sequences without recurrence or convolution. The self-attention mechanism computes attention weights for all pairs of positions in a sequence, allowing the model to directly access any part of the input. This parallelizable architecture trains much faster than RNNs and captures dependencies regardless of distance in the sequence. The encoder-decoder structure with multi-head attention has proven extremely effective for various tasks, leading to the development of large language models that power modern AI applications like ChatGPT, Google Translate, and code generation tools.",2025-08-05 22:38:49
+What is machine learning?,"ML is a method of data analysis that automates analytical model building. It uses algorithms that iteratively learn from data, allowing computers to find hidden insights without being explicitly programmed where to look. Applications include recommendation systems, fraud detection, medical diagnosis, and autonomous vehicles.",2025-08-05 22:42:34
+ How does NLP work?,"NLP is the technology used to aid computers to understand the human's natural language. It bridges the gap between computer understanding and human communication. NLP techniques include tokenization (breaking text into words), part-of-speech tagging, parsing (understanding grammar), semantic analysis (understanding meaning), and pragmatic analysis (understanding context and intent). Applications include chatbots, voice assistants, language translation, and text summarization.",2025-08-05 22:42:47
